@@ -3,7 +3,7 @@
 ## Entregue
 
 - Núcleo genérico em Markdown, com Canon, objetivos e áreas da vida, ciclo de projetos, operações, memória, recursos e aprendizagem.
-- Fluxos manuais de onboarding, contexto, projetos, briefing e revisão. Os fluxos são descritos em skills que também se podem ler diretamente.
+- Fluxos manuais de onboarding, contexto, projetos, briefing e revisão. A entrevista opcional [grill-me](../.agents/skills/grill-me/SKILL.md) ajuda a clarificar o arranque ou uma iniciativa com decisões em aberto.
 - Dois papéis de análise e revisão, com adaptadores nativos do Codex. Configuração declarativa dos fluxos iniciais e instruções para retomar falhas.
 - Governança para privacidade, autonomia e escrita coordenada. Estratégia de integração documentada por ambiente.
 
@@ -15,7 +15,7 @@ Consulta [arquitetura](architecture.md) para as decisões sobre autoridade e arm
 
 ## Validações iniciais
 
-Foram verificadas as ligações internas, os metadados das sete skills, a configuração TOML e a resolução dos dois papéis nativos. Num repositório local de ensaio, dados fictícios permitiram verificar o commit de uma preferência, a referência a um projeto ativo e o registo de uma falha com retoma identificada. O ensaio também confirmou que rascunhos, entregáveis locais e ficheiros representativos de segredos são ignorados pelo Git.
+Foram verificadas as ligações internas, os metadados das skills, a configuração TOML e a resolução dos dois papéis nativos. Num repositório local de ensaio, dados fictícios permitiram verificar o commit de uma preferência, a referência a um projeto ativo e o registo de uma falha com retoma identificada. O ensaio também confirmou que rascunhos, entregáveis locais e ficheiros representativos de segredos são ignorados pelo Git.
 
 O carregamento nativo pelo Codex ficou por testar porque o processo instalado não encontrou a sua pasta de utilizador neste ambiente. A descoberta em execução, a delegação, a entrega agendada e o acesso ao Dot e Drive continuam a exigir ensaios numa instância autorizada. Os modelos de briefing, revisão e aprendizagem foram preparados para execução manual.
 
