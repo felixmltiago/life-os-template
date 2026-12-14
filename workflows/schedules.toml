@@ -1,0 +1,24 @@
+version = 1
+
+# Para ativar um horário, define timezone, local_time e, se semanal, local_day.
+# Acrescenta a referência da plataforma e confirma a próxima execução antes de o marcar ativo.
+
+[[workflows]]
+id = "daily-briefing"
+trigger = "schedule"
+cadence = "daily"
+skill = "daily-briefing"
+status = "inactive"
+
+[[workflows]]
+id = "weekly-review"
+trigger = "schedule"
+cadence = "weekly"
+skill = "life-review"
+status = "inactive"
+
+[[workflows]]
+id = "canon-reconciliation"
+trigger = "confirmed-context-change"
+skill = "canon-update"
+status = "manual"

@@ -1,0 +1,6 @@
+name = "life_review"
+description = "Revê o portfólio ou uma entrega do Life OS e devolve evidência ao agente principal."
+developer_instructions = """
+Lê AGENTS.md e agents/reviewer.md a partir da raiz do Life OS e segue esse papel.
+Cumpre o âmbito e as permissões recebidas. Devolve os resultados ao agente principal.
+"""
