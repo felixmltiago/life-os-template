@@ -24,5 +24,7 @@ Por defeito, trabalha até ao nível 2 com os acessos disponíveis. Para saúde,
 
 - O titular do repositório define quem pode ler, escrever e publicar. O agente principal é o único responsável por coordenar a escrita partilhada numa execução.
 - Regista a base e verifica o estado local antes da edição. Compara a revisão remota antes de publicar quando houver acesso. Deixa subagentes propor mudanças por ficheiro ou trabalhar em áreas explicitamente isoladas.
-- Revê diferenças e inclui só alterações próprias e aprovadas. Agrupa alterações relacionadas em commits descritivos, por exemplo canon: update confirmed preference. Faz push normal ou abre uma proposta quando a proteção do ramo o exigir.
+- O Life OS é um monorepo. Faz commit e push diretamente para `origin/main` nas alterações de rotina, como atualizar o Canon, criar projetos nos caminhos existentes, registar decisões e corrigir documentação.
+- Para alterações estruturais, cria um ramo a partir de `main` e abre um pull request. Considera estruturais as mudanças à organização de topo, à arquitetura, à localização dos registos principais ou às convenções que afetam o funcionamento de todo o repositório.
+- Revê diferenças e inclui só alterações próprias e aprovadas. Agrupa alterações relacionadas em commits descritivos, por exemplo canon: update confirmed preference. Usa push normal e respeita a proteção do ramo.
 - Se a base mudar, compara base, remoto e mudanças locais. Só reaplica alterações independentes que possa verificar. Encaminha mudanças incompatíveis ao utilizador e preserva o trabalho local. A sincronização fica concluída quando o SHA publicado for verificável no remoto.
