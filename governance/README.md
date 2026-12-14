@@ -22,6 +22,8 @@ Por defeito, trabalha até ao nível 2 com os acessos disponíveis. Para saúde,
 
 ## Git e escrita coordenada
 
+- Trabalha na pasta local do monorepo. Lê, edita e valida os ficheiros no checkout. Usa o remoto no fecho da tarefa para rever o estado de publicação, fazer commit e push segundo estas convenções e confirmar o SHA publicado.
+
 - O titular do repositório define quem pode ler, escrever e publicar. O agente principal é o único responsável por coordenar a escrita partilhada numa execução.
 - Regista a base e verifica o estado local antes da edição. Compara a revisão remota antes de publicar quando houver acesso. Deixa subagentes propor mudanças por ficheiro ou trabalhar em áreas explicitamente isoladas.
 - O Life OS é um monorepo. Faz commit e push diretamente para `origin/main` nas alterações de rotina, como atualizar o Canon, criar projetos nos caminhos existentes, registar decisões e corrigir documentação.
