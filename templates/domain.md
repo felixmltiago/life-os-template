@@ -1,13 +1,13 @@
-# <Domínio>
+# <Domain>
 
-## Contexto e direção
+## Context and direction
 
-Situação atual, direção desejada, restrições e ligações ao Canon. Acrescenta a data de revisão quando a atualidade importar.
+Current situation, desired direction, constraints and links to the Canon. Add the review date when freshness matters.
 
-## Trabalho relevante
+## Relevant work
 
-Objetivos, projetos, responsabilidades recorrentes e decisões pendentes. Liga a cada registo existente.
+Goals, projects, recurring responsibilities and pending decisions. Link to each existing record.
 
-## Recursos e oportunidades
+## Resources and opportunities
 
-Referências autorizadas, lacunas de informação e ações que possam melhorar o domínio. Elimina as secções sem utilidade.
+Authorised references, information gaps and actions that could improve the domain. Delete sections that serve no purpose.

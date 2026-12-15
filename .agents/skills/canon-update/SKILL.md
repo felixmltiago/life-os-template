@@ -1,12 +1,12 @@
 ---
 name: canon-update
-description: Reconcilia factos, preferências e mudanças pessoais confirmadas no Canon, atualizando referências afetadas mediante autorização.
+description: Reconciles confirmed personal facts, preferences and changes into the Canon, updating affected references subject to authorisation.
 ---
 
-# Atualizar o Canon
+# Update the Canon
 
-1. Usa context-retrieval e o esquema em canon/index.md. Identifica o que mudou, a classificação, origem, âmbito e data. Uma preferência pontual só é duradoura quando essa intenção estiver clara. Uma hipótese permanece por validar.
-2. Procura registos que tratem do mesmo assunto. Se a atualização substitui uma entrada, conserva a informação que ainda se aplica, indica a nova data de confirmação e regista o histórico em memory/ apenas se for pertinente e autorizado.
-3. Verifica objetivos, projetos, compromissos e ligações afetados. Propõe a menor alteração útil e indica o que depende de clarificação. Inclui os caminhos que seriam editados e a revisão de base.
-4. Aplica quando a atualização de baixo risco estiver expressamente autorizada por pedido ou regra previamente aprovada. Para dados sensíveis, ambiguidades, contradições sem precedência clara ou mudanças consequenciais, obtém confirmação e verifica a política de retenção.
-5. Revê o diff, preserva edições alheias e segue a política Git. Sem permissão de escrita, fornece a proposta por ficheiro com base e aprovação registada. Confirma separadamente persistência local e publicação remota.
+1. Use context-retrieval and the schema in canon/index.md. Identify what changed, the classification, origin, scope and date. A one-off preference is only lasting when that intention is clear. A hypothesis remains to be validated.
+2. Look for records that deal with the same topic. If the update replaces an entry, keep the information that still applies, state the new confirmation date and record the history in memory/ only if relevant and authorised.
+3. Check affected goals, projects, commitments and links. Propose the smallest useful change and state what depends on clarification. Include the paths that would be edited and the base revision.
+4. Apply when the low-risk update is expressly authorised by a request or a previously approved rule. For sensitive data, ambiguities, contradictions without clear precedence or consequential changes, get confirmation and check the retention policy.
+5. Review the diff, preserve other people's edits and follow the Git policy. Without write permission, provide the proposal per file with the base and the recorded approval. Confirm local persistence and remote publication separately.

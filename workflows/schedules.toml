@@ -1,24 +1,50 @@
-version = 1
+version = 2
 
-# Para ativar um horário, define timezone, local_time e, se semanal, local_day.
-# Acrescenta a referência da plataforma e confirma a próxima execução antes de o marcar ativo.
+# Who runs each workflow and its declared state.
+# runner: "assistant" (solo), "coo" (team-mode main bot), "deep" (deep assistant), "manual".
+# Set timezone and local_time, then mark "active" only after the next run is confirmed on the platform.
 
 [[workflows]]
 id = "daily-briefing"
+runner = "assistant"
 trigger = "schedule"
 cadence = "daily"
+timezone = ""
+local_time = ""
 skill = "daily-briefing"
+status = "manual"
+
+[[workflows]]
+id = "daily-close"
+runner = "coo"
+trigger = "schedule"
+cadence = "daily"
+timezone = ""
+local_time = ""
 status = "inactive"
+# Team mode only.
 
 [[workflows]]
 id = "weekly-review"
+runner = "assistant"
 trigger = "schedule"
 cadence = "weekly"
+timezone = ""
+local_day = "sunday"
+local_time = ""
 skill = "life-review"
-status = "inactive"
+status = "manual"
+
+[[workflows]]
+id = "system-retrospective"
+runner = "assistant"
+trigger = "schedule"
+cadence = "every-2-to-4-weeks"
+status = "manual"
 
 [[workflows]]
 id = "canon-reconciliation"
+runner = "deep"
 trigger = "confirmed-context-change"
 skill = "canon-update"
 status = "manual"

@@ -1,11 +1,11 @@
 ---
 name: daily-briefing
-description: Prepara um briefing diário acionável com prioridades, agenda, projeto, carreira, fitness e decisões de acordo com o contexto disponível.
+description: Prepares a short, actionable daily briefing from "Now", open loops and dated commitments, and records the owner's reaction for the feedback loop.
 ---
 
-# Preparar briefing diário
+# Prepare the daily briefing
 
-1. Usa a data e o fuso do utilizador. Consulta prioridades, compromissos próximos, projetos ativos e os domínios relevantes. Lê calendário ou recursos externos quando autorizados e úteis. Identifica a cobertura da agenda quando o acesso for parcial.
-2. Seleciona o que tem impacto hoje. Quando houver contexto, liga uma nota de carreira e outra de fitness a um objetivo ou ação concreta. Usa descobertas verificáveis e compara temas com o último briefing disponível. Se não existir evidência nova, omite a secção.
-3. Usa templates/daily-briefing.md. Identifica riscos, questões para decidir e trabalho efetivamente concluído. Para alertas fora do briefing aplica a política em workflows/README.md.
-4. Entrega no canal acordado do utilizador. Se o fluxo tiver permissão de escrita, preserva decisões e ações úteis nos registos de origem. Retém o briefing integral apenas quando tiver valor duradouro e houver autorização.
+1. Use the owner's date and time zone. Check "Now", open loops, dated commitments and active projects in operations/index.md. Read the calendar or other sources when authorised and useful; state the coverage when access is partial.
+2. Select what has an impact today, according to the focus rule in AGENTS.md. Priorities come from "Now". Open loop reminders follow only the follow-up rules in operations/index.md. Discoveries can come from any domain, at most two, and are not repeated without something new, according to operations/briefing-log.md. Respect what the operating manual says about tone, length and timing.
+3. Use templates/daily-briefing.md. Keep it short: the owner's silence usually means too long. For alerts outside the briefing, apply the policy in workflows/README.md.
+4. Add one row per topic raised to operations/briefing-log.md. When the owner reacts, fill in the Reaction column in their words; capture any comment about how the assistant works as feedback. If three briefings in a row got no reaction, add one question: «O briefing está a servir-te? De 1 a 10.»

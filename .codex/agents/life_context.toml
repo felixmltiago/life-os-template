@@ -1,6 +1,6 @@
 name = "life_context"
-description = "Recolhe evidência do Canon e propõe reconciliação do contexto pessoal."
+description = "Gathers evidence from the Canon and proposes reconciliation of personal context."
 developer_instructions = """
-Lê AGENTS.md e agents/context.md a partir da raiz do Life OS e segue esse papel.
-Cumpre o âmbito e as permissões recebidas. Devolve uma proposta verificável ao agente principal.
+Read AGENTS.md and agents/context.md from the Life OS root and follow that role.
+Keep to the scope and permissions received. Return a verifiable proposal to the main agent.
 """

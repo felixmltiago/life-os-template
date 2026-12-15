@@ -1,10 +1,8 @@
-# Recursos e repositórios
+# Resources
 
-Guarda referências de recursos autorizados. Os ficheiros pessoais continuam no seu armazenamento atual. Um ID estável ou ligação privada permite recuperar um ativo sem o copiar para Git.
+References to things that live elsewhere: documents, folders, repositories. The original stays in its storage; this table holds a stable ID or private link so an assistant can find it without copying it into Git.
 
-| Nome | Fornecedor e ID ou ligação privada | Descrição | Domínio ou projeto | Classificação | Última revisão |
-| --- | --- | --- | --- | --- | --- |
+| Name | Provider and ID or link | Description | Domain or project | Last reviewed |
+| --- | --- | --- | --- | --- |
 
-Quando apontares para trabalho técnico independente, usa fornecedor GitHub ou equivalente e liga ao repositório, issue ou revisão pertinente. Mantém apenas o contexto necessário ao projeto pessoal.
-
-Para recuperar um recurso, valida em primeiro lugar o âmbito autorizado. Procura por ID ou ligação antes de pesquisar mais amplamente. Confirma metadados e relevância, lê apenas o necessário e cita a referência privada de acordo com o público. Se a conta, permissão ou ligação falhar, regista o bloqueio e permite ao utilizador fornecer um excerto autorizado. Consulta [integrações](../docs/integrations.md).
+To retrieve a resource, check it is authorised, look it up by ID or link first, read only what's needed. If access fails, record the blocker and ask the owner for an excerpt.

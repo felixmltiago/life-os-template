@@ -1,19 +1,23 @@
-# Briefing diário · <data e fuso>
+# Briefing · <date>
 
-## Prioridades e agenda
+Five lines is a good briefing; more needs a reason. Remove empty sections.
 
-Coloca primeiro as ações com impacto hoje e os compromissos com hora ou prazo. Indica fontes indisponíveis se afetarem a cobertura.
+## Today
 
-## Projetos e pendências
+Up to three priorities from "Now" in [operations](../operations/index.md), each with the first action and the deadline when known. Commitments that need preparation today.
 
-Apresenta bloqueio, ação já preparada, responsável e prazo quando existirem.
+## Open loops
 
-## Carreira, fitness e descobertas
+Only those the [follow-up rules](../operations/index.md#follow-up-rules) say to bring up today, each with where it stands and a small next step. On the third reminder: a 10-minute step already prepared and the real consequence.
 
-Escolhe itens úteis e contextualizados. Liga cada item à fonte e a uma ação, objetivo ou tema de prática.
+## One decision
 
-## Trabalho concluído e decisões
+The one decision that is blocking work, with what's already prepared and the minimum the owner needs to answer.
 
-Indica trabalho verificado e decisões com a informação necessária para o utilizador escolher.
+## Discoveries
 
-Remove secções vazias e repetições. Ajusta o detalhe à urgência.
+At most two, only with something new: what it is, why it matters to the owner, the next step, the source.
+
+---
+
+Reage numa palavra: útil · ruído · demasiado · faltou …

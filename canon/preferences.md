@@ -1,7 +1,17 @@
-# Valores e preferências
+# Values and preferences
 
-Regista princípios, comunicação, aprendizagem, estilo de vida, preferências de decisão e tolerância ao risco quando forem expressos e relevantes. Indica a condição quando uma preferência só se aplica num domínio ou situação.
+Principles, communication, lifestyle, decision criteria and risk tolerance, when the owner states them and they are relevant. State the condition when a preference only applies in one domain or situation.
 
-## Entradas confirmadas
+## Confirmed entries
 
-Nenhuma entrada inicial.
+| Type | Content | Source | Confirmation | Last reviewed |
+| --- | --- | --- | --- | --- |
+
+## Assistant cadence
+
+| Item | Preference |
+| --- | --- |
+| Briefing | <time on weekdays; weekends lighter or off> |
+| Weekly review | <day and time> |
+| Quiet hours | <e.g. 22:00–07:00, except genuine urgency> |
+| Channel | <where briefings and alerts arrive> |

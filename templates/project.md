@@ -1,22 +1,22 @@
-# <Projeto>
+# <Project>
 
-| Campo | Valor |
+| Field | Value |
 | --- | --- |
-| ID | <identificador-estável> |
-| Domínio | <domínio> |
-| Estado | <proposto, backlog, ativo, em pausa, concluído ou cancelado> |
-| Prioridade | <se definida> |
-| Datas | <criação, alvo e última revisão, quando aplicável> |
-| Objetivos | <ligações ou IDs> |
+| ID | <stable-identifier> |
+| Domain | <domain> |
+| Status | <proposed, backlog, active, paused, completed or cancelled> |
+| Priority | <if defined> |
+| Dates | <created, target and last review, where applicable> |
+| Goals | <links or IDs> |
 
-## Resultado e critérios de sucesso
+## Outcome and success criteria
 
-Descreve a mudança desejada e como verificar que aconteceu.
+Describe the desired change and how to verify that it happened.
 
-## Próxima ação e dependências
+## Next action and dependencies
 
-Indica a primeira ação, responsável, prazo se acordado e eventuais bloqueios.
+State the first action, owner, deadline if agreed and any blockers.
 
-## Progresso e decisões
+## Progress and decisions
 
-Mantém um resumo atual e liga a decisões ou recursos pertinentes. Divide em ficheiros de plano, contexto e entregáveis quando o volume o justificar.
+Keep a current summary and link to relevant decisions or resources. Split into plan, context and deliverables files when the volume justifies it.

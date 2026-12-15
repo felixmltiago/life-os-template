@@ -1,18 +1,19 @@
-# Arquitetura
+# Architecture
 
-O assistente conversa com o utilizador e faz a triagem. Um ambiente de execução, por exemplo Codex, lê as instruções, aplica os procedimentos e submete alterações autorizadas. O repositório privado mantém o contexto e os registos duradouros. Um conector autorizado pode recuperar dados dinâmicos ou ativos privados de outra fonte.
+A private Git repository of Markdown files is the shared memory. Assistants read it, act, and write back small commits. Documents and photos stay in their own storage; the repository holds summaries and links.
 
-## Decisões iniciais
+## Decisions
 
-- **Markdown como base comum.** O núcleo não depende da memória do assistente nem de um serviço de recuperação. [AGENTS.md](../AGENTS.md), os índices e a pesquisa local permitem recuperar o mínimo necessário. As skills são procedimentos legíveis que funcionam também por leitura direta.
-- **Um registo por estado.** O Canon guarda contexto atual. A memória preserva histórico útil. A informação de um domínio herda contexto global através de ligações. Um projeto guarda o seu próprio estado e o [índice](../projects/index.md) aponta para o caminho atual.
-- **Estrutura progressiva.** Mantém alguns índices permanentes e cria ficheiros operacionais a pedido. A estrutura de um projeto cresce quando o trabalho exigir um plano, entregável ou histórico próprio.
-- **Papéis portáteis.** Os [papéis](../agents/README.md) são a referência. Os ficheiros nativos do Codex remetem para os papéis, preservando a configuração de segurança da sessão. O agente principal consolida propostas e gere escrita.
-- **Separação de ativos.** O [registo de recursos](../registry/resources.md) guarda referências privadas. A fonte continua a deter o ficheiro original e a controlar o acesso.
-- **Agendamento explícito.** Os [fluxos](../workflows/README.md) são executáveis manualmente. Os registos declarativos descrevem cadência e estado. A plataforma escolhida é responsável pelo disparo, pelas permissões e pela entrega.
+- **Markdown as the common base.** The core doesn't depend on any assistant's memory or a retrieval service. [AGENTS.md](../AGENTS.md), the indexes and search are enough. Skills are readable procedures that work by direct reading.
+- **Small context, tight loop.** Start with a one-page brief and three fronts. Depth comes from the [feedback loop](feedback-loop.md), not from up-front interviews.
+- **Hot, warm, cold.** Every routine reads only the brief, the handoff and "Now"; the rest on demand ([context budget](../agents/README.md#context-budget)).
+- **One record per fact.** The Canon holds current context, memory holds useful history, goals hold the numbers, a project holds its own state. Link, don't repeat.
+- **Countable tables.** The done-log, the briefing log and the open loops have fixed columns so the weekly review can count them.
+- **Solo first, team later.** One assistant can run everything. A team (a main bot plus specialists, with a deep assistant) is an option once the loop works ([the team](../agents/README.md)).
+- **Portable.** Anything important is written here, so the system survives a change of platform, tool or assistant.
 
-## Usar contexto já existente
+## Using existing context
 
-Se já usas o AI Project Template, escolhe os dados autorizados para importar. Encaminha preferências e situação atual para o Canon, objetivos e progresso para o projeto correspondente e decisões passadas úteis para a memória. Revê duplicados e divergências antes de gravar. Mantém ligações privadas para ativos. Preserva a organização das pastas no Drive e migra apenas o contexto com valor.
+To import context from elsewhere (notes, another assistant's memory), choose only what is useful and confirmed. Preferences and situation go to the Canon, targets to goals, open matters to operations, past decisions worth keeping to memory. Review duplicates before saving.
 
-Para mudar de assistente, usa [fechar](../commands/close.md) e [iniciar](../commands/start.md). Se só houver acesso de leitura, passa a revisão e um conjunto mínimo de referências. Quando houver escrita autorizada, reconcilia a versão remota e verifica a publicação. Segue a [governança](../governance/README.md) para tratar conflitos.
+To switch assistant, use [close](../commands/close.md) and [start](../commands/start.md).

@@ -1,11 +1,11 @@
 ---
 name: context-retrieval
-description: Recupera contexto atual e mínimo do Life OS para iniciar tarefas, retomar trabalho, verificar atualidade ou transmitir contexto entre áreas.
+description: Retrieves current, minimal Life OS context to start tasks, resume work, check freshness or pass context between areas.
 ---
 
-# Recuperar contexto
+# Retrieve context
 
-1. Confirma a raiz, a revisão e se a fonte é a cópia local, o remoto autorizado ou um pacote fornecido. Em Git consulta git status --short --branch e git rev-parse --verify HEAD. Numa cópia sem commits, identifica esse estado. Para sincronização explícita, usa git fetch autorizado e consulta o SHA remoto com git show. Preserva o trabalho local.
-2. Lê o índice do Canon, os ficheiros pessoais relevantes, o domínio e o projeto ou compromisso. Segue ligações para objetivos, memória e recursos apenas quando mudarem a análise. Em caso de dúvida sobre uma preferência derivada, verifica a entrada original.
-3. Verifica datas, validade e possíveis contradições. Se o remoto estiver inacessível, indica a revisão conhecida. Para ações dependentes de atualidade, trata contexto antigo ou ausente como bloqueio. Um pedido independente pode prosseguir com a limitação indicada.
-4. Devolve ao agente ou utilizador a ação, as restrições, as referências indispensáveis e as incertezas. Para delegar usa o formato em agents/README.md. Este procedimento é de leitura. Entrega uma proposta de correção quando encontrares um conflito.
+1. Confirm the root, the revision and whether the source is the local copy, the authorised remote or a supplied package. In Git, check git status --short --branch and git rev-parse --verify HEAD. In a copy with no commits, identify that state. For explicit synchronisation, use an authorised git fetch and check the remote SHA with git show. Preserve local work.
+2. Read the Canon index, the relevant personal files, the domain and the project or commitment. Follow links to goals, memory and resources only when they change the analysis. When in doubt about a derived preference, check the original entry.
+3. Check dates, validity and possible contradictions. If the remote is unreachable, state the known revision. For actions that depend on freshness, treat old or missing context as a blocker. An independent request can proceed with the limitation stated.
+4. Return to the agent or user the action, the constraints, the essential references and the uncertainties. To delegate, use the format in agents/README.md. This procedure is read-only. Deliver a correction proposal when you find a conflict.

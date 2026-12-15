@@ -1,13 +1,13 @@
 ---
 name: grill-me
-description: Conduz uma entrevista opcional em rondas para clarificar o primeiro arranque do Life OS ou um projeto com decisões interdependentes.
+description: Runs an optional interview in rounds to clarify the first Life OS start-up or a project with interdependent decisions.
 ---
 
-# Clarificar uma ideia
+# Clarify an idea
 
-1. Usa o pedido e os ficheiros autorizados para apurar factos e reaproveitar decisões já tomadas. Identifica o resultado pretendido, os limites e as escolhas de que dependem as próximas decisões.
-2. Em cada ronda, faz até três perguntas cujas respostas permitam avançar. Sugere uma opção concreta para cada pergunta e explica brevemente o motivo. Aguarda pela resposta antes de fazer perguntas que dependam dessas escolhas. O utilizador pode adiar uma pergunta ou pedir para fechar a entrevista.
-3. Para iniciar o Life OS, centra a conversa na primeira prioridade, no contexto que vale a pena guardar e na próxima ação. Para um projeto, clarifica resultado, critério observável, âmbito, dependências e primeira ação.
-4. Apresenta um resumo curto com as decisões, as dúvidas que subsistem e a próxima ação. Confirma o resumo antes de guardar decisões ou contexto pessoal. Após validação, retoma [personal-context-bootstrap](../personal-context-bootstrap/SKILL.md) ou [project-management](../project-management/SKILL.md), conforme o pedido.
+1. Use the request and the authorised files to establish facts and reuse decisions already taken. Identify the intended outcome, the limits and the choices the next decisions depend on.
+2. In each round, ask up to three questions whose answers allow progress. Suggest a concrete option for each question and briefly explain why. Wait for the answer before asking questions that depend on those choices. The user can postpone a question or ask to close the interview.
+3. To start the Life OS, centre the conversation on the first priority, the context worth keeping and the next action. For a project, clarify outcome, observable criterion, scope, dependencies and first action.
+4. Present a short summary with the decisions, the remaining doubts and the next action. Confirm the summary before saving decisions or personal context. After validation, return to [personal-context-bootstrap](../personal-context-bootstrap/SKILL.md) or [project-management](../project-management/SKILL.md), depending on the request.
 
-Adaptação de [grill-me e grilling, de Matt Pocock](https://github.com/mattpocock/skills/tree/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity), via AI Project Template. [Licença MIT](LICENSE.txt).
+Adapted from [grill-me and grilling, by Matt Pocock](https://github.com/mattpocock/skills/tree/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity), via AI Project Template. [MIT Licence](LICENSE.txt).

@@ -1,7 +1,8 @@
-# Ambições e situação atual
+# Ambitions and current situation
 
-Regista motivações, ambições, circunstâncias, padrões confirmados e restrições com efeito no trabalho. Liga a objetivos e domínios pertinentes. Revê entradas temporárias na data combinada.
+Circumstances, plans, confirmed patterns and constraints that affect the work. Targets and how they are measured are in [goals](../goals/index.md). Review temporary entries on the agreed date.
 
-## Entradas confirmadas
+## Confirmed entries
 
-Nenhuma entrada inicial.
+| Type | Content | Source | Confirmation | Last reviewed |
+| --- | --- | --- | --- | --- |

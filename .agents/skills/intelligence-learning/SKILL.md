@@ -1,11 +1,11 @@
 ---
 name: intelligence-learning
-description: Investiga uma oportunidade relevante ou prepara aprendizagem prática a partir de um objetivo, de uma competência a desenvolver ou de um stream autorizado.
+description: Researches a relevant opportunity or prepares practical learning from a goal, a competence to develop or an authorised stream.
 ---
 
-# Investigar e apoiar aprendizagem
+# Research and support learning
 
-1. Confirma a pergunta, o domínio, a motivação e as fontes autorizadas. Para um stream recorrente, consulta intelligence/index.md antes de procurar.
-2. Verifica fontes, data e qualidade da evidência. Classifica novidade, relevância pessoal, risco, esforço e ligação a um objetivo. Propõe uma ação útil e aplica a política de notificações. Regista só descobertas que valha a pena recuperar.
-3. Se houver uma lacuna de competência, confirma-a ou apresenta-a como hipótese. Propõe um resultado observável, uma explicação breve, um exercício realista, critérios de feedback e uma aplicação no trabalho ou dia a dia. Usa o modelo de aprendizagem em intelligence/index.md.
-4. Devolve fontes, incertezas e próximo passo. Para saúde ou finanças aplica as restrições de governança. Sem acesso à fonte, indica o que conseguiste verificar e a ação que depende da fonte.
+1. Confirm the question, the domain, the motivation and the authorised sources. For a recurring stream, check intelligence/index.md before searching.
+2. Check sources, date and quality of the evidence. Classify novelty, personal relevance, risk, effort and link to a goal. Propose a useful action and apply the notification policy. Record only discoveries worth retrieving.
+3. If there is a competence gap, confirm it or present it as a hypothesis. Propose an observable outcome, a brief explanation, a realistic exercise, feedback criteria and an application at work or in daily life. Use the learning template in intelligence/index.md.
+4. Return sources, uncertainties and next step. For health or finances, apply the governance restrictions. Without access to the source, state what you were able to verify and the action that depends on the source.

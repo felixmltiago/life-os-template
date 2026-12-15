@@ -1,5 +1,5 @@
-# Memória
+# Memory
 
-Guarda aqui acontecimentos, decisões anteriores, reflexões e aprendizagens com utilidade duradoura e autorização para retenção. Cria um ficheiro AAAA-MM-DD-assunto.md quando um registo fizer falta.
+Events, past decisions, reflections and lessons with lasting value. Create `YYYY-MM-DD-subject.md` when a record is needed.
 
-Inclui data, classificação, resumo breve, proveniência e impacto. Para decisões, inclui motivo e a referência à decisão que as substituiu quando existir. Usa ligações ao [Canon](../canon/index.md), ao projeto ou ao domínio atual. Revê a retenção quando o contexto mudar e respeita a [governança](../governance/README.md).
+Include the date, a short summary, the source and the impact. For decisions, include the reason and a link to whatever superseded it. Link to the [Canon](../canon/index.md), project or domain. Monthly summaries of the [briefing log](../operations/briefing-log.md) and lessons from system retrospectives also land here.

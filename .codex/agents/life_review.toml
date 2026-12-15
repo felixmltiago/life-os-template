@@ -1,6 +1,6 @@
 name = "life_review"
-description = "Revê o portfólio ou uma entrega do Life OS e devolve evidência ao agente principal."
+description = "Reviews the portfolio or a Life OS delivery and returns evidence to the main agent."
 developer_instructions = """
-Lê AGENTS.md e agents/reviewer.md a partir da raiz do Life OS e segue esse papel.
-Cumpre o âmbito e as permissões recebidas. Devolve os resultados ao agente principal.
+Read AGENTS.md and agents/reviewer.md from the Life OS root and follow that role.
+Keep to the scope and permissions received. Return the results to the main agent.
 """

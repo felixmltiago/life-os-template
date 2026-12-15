@@ -1,11 +1,11 @@
 ---
 name: project-management
-description: Decide se um objetivo justifica um projeto pessoal e cria, atualiza, pausa ou encerra projetos, preservando estado e referências.
+description: Decides whether a goal justifies a personal project and creates, updates, pauses or closes projects, preserving state and references.
 ---
 
-# Gerir um projeto
+# Manage a project
 
-1. Usa context-retrieval para ler o objetivo, as restrições e os projetos relacionados. Se a intenção for uma ação isolada ou responsabilidade recorrente, propõe registá-la em operações. Se já existir um projeto equivalente, propõe a atualização do existente.
-2. Para uma iniciativa finita, define resultado, critério verificável, domínio, dependências, primeira ação e estado. Se o utilizador pedir uma entrevista ou a ideia tiver decisões interdependentes, usa [grill-me](../grill-me/SKILL.md). Assume datas apenas quando forem indicadas ou acordadas. Adapta templates/project.md a um README na localização definida em projects/index.md.
-3. Se a criação ou atualização estiver autorizada, confirma que o identificador é único e preserva referências no índice. Em mudança de grupo, verifica se o destino está livre, move o projeto sem substituir ficheiros e atualiza ligações na mesma alteração. Caso haja divergência, apresenta-a antes de escrever.
-4. Regista progresso observado, bloqueios, próxima ação e decisões aprovadas. Para encerrar, compara o resultado com os critérios, descreve pendências e propõe cancelar ou concluir conforme a evidência. Revê o diff e devolve localização, estado e próximo passo.
+1. Use context-retrieval to read the goal, the constraints and related projects. If the intention is a one-off action or a recurring responsibility, propose recording it in operations. If an equivalent project already exists, propose updating the existing one.
+2. For a finite initiative, define outcome, verifiable criterion, domain, dependencies, first action and status. If the user asks for an interview or the idea has interdependent decisions, use [grill-me](../grill-me/SKILL.md). Assume dates only when they have been given or agreed. Adapt templates/project.md into a README at the location defined in projects/index.md.
+3. If creation or update is authorised, confirm that the identifier is unique and preserve references in the index. When moving group, check that the destination is free, move the project without overwriting files and update links in the same change. If there is a divergence, present it before writing.
+4. Record observed progress, blockers, next action and approved decisions. To close, compare the outcome with the criteria, describe pending items and propose cancelling or completing according to the evidence. Review the diff and return location, status and next step.

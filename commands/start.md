@@ -1,5 +1,5 @@
-# Iniciar ou retomar
+# Start or resume
 
-1. Confirma a cópia, o objetivo e o acesso de que dispões. Para trabalho com vários agentes ou sessões, segue [context-retrieval](../.agents/skills/context-retrieval/SKILL.md) para determinar a revisão e preservar alterações locais.
-2. Recupera o último resultado verificado e o próximo passo no projeto ou em [operações](../operations/index.md). Consulta [estado de execução](../workflows/README.md#execução-e-falhas) quando o pedido retomar um fluxo interrompido.
-3. Resolve o pedido com o contexto disponível. Identifica documentos desatualizados ou bloqueios quando afetarem o resultado. Para uma primeira configuração, usa [personal-context-bootstrap](../.agents/skills/personal-context-bootstrap/SKILL.md).
+1. Read the hot layer: [the brief](../canon/brief.md), the [handoff](../operations/handoff.md) and "Now" in [operations](../operations/index.md). If the brief still has placeholders, offer the [quick start](../.agents/skills/personal-context-bootstrap/SKILL.md).
+2. Confirm the copy and the access you have. With several assistants or sessions, follow [context-retrieval](../.agents/skills/context-retrieval/SKILL.md) to determine the revision and preserve local changes.
+3. Resolve the request with the minimum context ([tiered reading](../AGENTS.md#tiered-reading)). For assistant work, apply the [right hand mandate](../docs/right-hand.md).

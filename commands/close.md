@@ -1,5 +1,6 @@
-# Fechar ou passar trabalho
+# Close or hand over work
 
-1. Valida o progresso contra o pedido. Regista no projeto ou em [operações](../operations/index.md) o último resultado verificável e o próximo passo quando a atualização estiver autorizada.
-2. Encaminha mudanças pessoais duradouras para [canon-update](../.agents/skills/canon-update/SKILL.md). Mantém conversas e rascunhos temporários fora dos registos permanentes.
-3. Se ficar trabalho pendente, usa o [modelo de estado](../workflows/README.md#execução-e-falhas). Regista a base Git, alterações locais relevantes, verificação por concluir e quem pode retomar. A revisão disponível no próximo ambiente pode ser diferente.
+1. Record what closed in the [done-log](../operations/done-log.md) and any feedback the owner gave in the [inbox](../inbox/README.md).
+2. Update the [session handoff](../operations/handoff.md). Record in the project or in [operations](../operations/index.md) the last verifiable result and the next step.
+3. Route lasting personal changes to [canon-update](../.agents/skills/canon-update/SKILL.md). Keep conversations and drafts out of the permanent records.
+4. If work is left pending, use [state/](../state/README.md).

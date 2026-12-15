@@ -1,22 +1,28 @@
 # Personal Canon
 
-Registo atual e validado do que ajuda a compreender o utilizador e agir no seu interesse. Parte do pedido e escolhe apenas os ficheiros relevantes.
+Current, validated record of what helps an assistant understand the owner and act in their interest. Start from the request and pick only the relevant files.
 
-- [Identidade e história](identity.md) reúne contexto biográfico, competências, forças e limitações.
-- [Valores e preferências](preferences.md) reúne princípios, comunicação, aprendizagem, estilo de vida e critérios de decisão.
-- [Ambições e situação atual](current-state.md) reúne direção, restrições e padrões relevantes. Os resultados concretos estão em [objetivos](../goals/index.md).
+**Light by design.** The quick start fills only the [one-page brief](brief.md). Everything else grows from use: feedback fills the [operating manual](operating-manual.md), corrections and life events update the rest. Add depth only when it would change a recommendation.
 
-Cada entrada duradoura pode usar **tipo · conteúdo · fonte autorizada · confirmação · última revisão**. Acrescenta confiança quando a distinção for útil. Estados temporários usam data de validade ou revisão. Uma hipótese aguarda validação no âmbito de trabalho apropriado.
+| File | What it holds | When it gets filled |
+| --- | --- | --- |
+| [You on one page](brief.md) | The summary every assistant reads first | Quick start; regenerated when a source changes |
+| [Operating manual](operating-manual.md) | How you work: what gets you started, what makes you put things off, the tone that works, confirmed rules | From weekly feedback |
+| [Values and preferences](preferences.md) | Principles, communication, decision criteria | When you state one |
+| [Ambitions and current situation](current-state.md) | Circumstances, plans and constraints that affect the work | When something changes |
+| [Identity and history](identity.md) | Background, skills, strengths, interests | Only when useful |
+| [Telos](telos.md) | Direction, story and what you want to build | Optional, for the deep layer |
 
-| Tipo | Significado |
+Each durable entry may use **type · content · source · confirmation · last reviewed**. Temporary states carry an expiry or review date. A hypothesis waits for confirmation.
+
+| Type | Meaning |
 | --- | --- |
-| Facto | Informação confirmada |
-| Preferência | Escolha ou tendência expressa pelo utilizador |
-| Decisão | Escolha validada |
-| Objetivo | Resultado desejado |
-| Plano | Intenção de ação |
-| Observação | Observação assente em evidência |
-| Hipótese | Interpretação por validar |
-| Evento | Ocorrência histórica |
+| Fact | Confirmed information |
+| Preference | Choice or tendency the owner expressed |
+| Decision | Validated choice |
+| Plan | Intention to act |
+| Observation | Something grounded in evidence |
+| Hypothesis | Interpretation still to be validated |
+| Event | Something that happened |
 
-Usa [canon-update](../.agents/skills/canon-update/SKILL.md) para alterações. Os acontecimentos e decisões substituídas que valha a pena reter vão para a [memória](../memory/index.md).
+Use [canon-update](../.agents/skills/canon-update/SKILL.md) for changes. Events and superseded decisions worth keeping go to [memory](../memory/index.md). Goals live in [goals](../goals/index.md), not here.

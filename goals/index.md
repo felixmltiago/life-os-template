@@ -1,8 +1,32 @@
-# Objetivos
+# Goals
 
-Regista objetivos confirmados por horizonte: visão, longo prazo, ano ou trimestre. Uma entrada por objetivo basta. Identifica os que estão ativos pelo estado e liga as iniciativas correspondentes.
+Single source for targets, how they are measured and the latest evidence. Other files link here and do not repeat numbers. Start with at most three active goals.
 
-| ID | Resultado e forma de medir | Domínio | Horizonte ou data | Estado | Projetos |
-| --- | --- | --- | --- | --- | --- | --- |
+In a check-in, report per goal: **target, evidence and date, what changed, obstacle or missing data, next action**. Review only the goals where there is a change, a blocker or a useful decision.
 
-Estados possíveis: proposto, ativo, em pausa, concluído, cancelado. Na revisão, verifica progresso, critérios de sucesso, dependências e limites de capacidade antes de mudar prioridades.
+States: proposed, active, paused, done, cancelled.
+
+## Portfolio
+
+| ID | Goal | State | Horizon | Domain | Project |
+| --- | --- | --- | --- | --- | --- |
+
+IDs: `G-<AREA>-<NN>`, for example `G-HEALTH-01`.
+
+## Measurement and evidence
+
+One section per active goal:
+
+```
+### G-<AREA>-<NN> · <goal>
+
+- Target: <what, by when>.
+- How to measure: <the number or the observable signal>.
+- Starting point: <value and date, or "to measure">.
+- Weekly signal: <the one question the weekly review asks>.
+- Latest evidence: <value, date, source>.
+```
+
+## Tensions between goals
+
+When two goals compete for the same time, money or energy, record the tension and the order the owner chose.

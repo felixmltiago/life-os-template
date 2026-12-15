@@ -1,13 +1,13 @@
-# Domínios
+# Domains
 
-Cria domains/<domínio>.md a partir do [modelo](../templates/domain.md) quando houver contexto ou trabalho relevante. Usa ligações a entradas do Canon, objetivos, projetos, rotinas e recursos.
+Permanent areas of life. Create `domains/<id>.md` from the [template](../templates/domain.md) only when there is context or work worth keeping. Link to Canon entries, goals, projects, routines and resources.
 
-| Domínio | Identificador sugerido | Exemplos de âmbito |
+| Domain | Suggested ID | Examples |
 | --- | --- | --- |
-| Carreira | career | Desenvolvimento profissional e responsabilidades |
-| Saúde e fitness | health-and-fitness | Rotinas, treino e educação |
-| Finanças pessoais | finances | Orçamento e organização financeira |
-| Casa e estilo de vida | home-and-lifestyle | Manutenção, logística e hábitos |
-| Relações e vida social | relationships-and-social | Compromissos sociais e limites de privacidade |
-| Tecnologia | technology | Ferramentas, ativos e aprendizagem técnica |
-| Desenvolvimento pessoal | personal-development | Competências e prática deliberada |
+| Career | career | Current job, development, professional brand |
+| Health and fitness | health-and-fitness | Training, check-ups, habits |
+| Finances | finances | Budget, bills, savings, insurance |
+| Home and lifestyle | home-and-lifestyle | Housekeeping, maintenance, car |
+| Relationships and social life | relationships-and-social | Friends, family, events |
+| Personal development | personal-development | Learning, skills, travel |
+| Admin | admin | Documents, taxes, renewals |

@@ -1,7 +1,12 @@
-# Identidade e história
+# Identity and history
 
-Preenche apenas após validação. Inclui, quando útil, contexto pessoal ou profissional, acontecimentos marcantes, competências, forças e limitações. Usa referências mínimas para factos de maior sensibilidade e preserva a privacidade de terceiros.
+Fill in only after confirmation and only what helps the assistant act better: professional and personal context, skills, strengths, limitations, interests. Use minimal references for sensitive facts and protect third parties' privacy.
 
-## Entradas confirmadas
+## Confirmed entries
 
-Nenhuma entrada inicial.
+| Type | Content | Source | Confirmation | Last reviewed |
+| --- | --- | --- | --- | --- |
+
+## Interests
+
+<What the owner enjoys: useful for suggestions that actually fit.>

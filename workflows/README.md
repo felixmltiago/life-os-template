@@ -1,38 +1,39 @@
-# Fluxos operacionais
+# Workflows
 
-[Agendamentos](schedules.toml) contém os fluxos iniciais e o seu estado declarativo. Podes executá-los manualmente com as skills indicadas. As frequências são sugestões para uma futura instância pessoal.
+[Schedules](schedules.toml) lists each workflow, who runs it and its declared state. Every workflow can also run manually: just ask. Schedule a workflow only after it has been useful manually for a couple of weeks.
 
-- **Briefing diário** consulta o estado conhecido, prepara ações e devolve um resumo ao utilizador.
-- **Revisão semanal** compara resultados, capacidade e prioridades, com propostas de alteração.
-- **Reconciliação do Canon** inicia-se por uma interação relevante e autorizada. A autorização de escrita segue a política do Canon.
-- **Revisões mensais ou trimestrais** podem reutilizar a revisão semanal com horizonte e objetivos ajustados, quando houver uma necessidade concreta.
+- **Daily briefing:** checks "Now", open loops and dates, sends a short summary and records the reaction ([daily-briefing](../.agents/skills/daily-briefing/SKILL.md)).
+- **Daily close** (team mode): records what closed, what opened and any feedback.
+- **Weekly review:** numbers, goals, portfolio and the feedback loop: one change to how the assistant works ([life-review](../.agents/skills/life-review/SKILL.md)).
+- **System retrospective** (every two to four weeks): remove what nobody uses; anything new pays the toll first ([feedback loop](../docs/feedback-loop.md#the-loops)).
 
-## Ativação
+## Request routing
 
-Escolhe ambiente, origem, fuso, horário, destino, permissões e condição de paragem. Ensaiar primeiro com dados autorizados permite confirmar acesso e cobertura. Após aprovação, procura um agendamento equivalente, configura apenas um e verifica a próxima execução na plataforma. Podes pausar ou rever pela mesma plataforma. O estado no ficheiro TOML só é alterado após essa verificação.
+| Request or signal | Check | Result |
+| --- | --- | --- |
+| «Faz o meu briefing» | [Operations](../operations/index.md) and the [briefing log](../operations/briefing-log.md) | [Briefing](../templates/daily-briefing.md) |
+| «Como vão os meus objetivos?» | [Goals](../goals/index.md) | Per goal: target, evidence, next step |
+| «Revê a minha semana» | Goals, operations, [done-log](../operations/done-log.md), briefing log, feedback captures | [Weekly review](../templates/weekly-review.md) |
+| «Fechei X» | The loop in operations | Loop leaves the table; row in the done-log |
+| A reaction or comment about the assistant | — | Captured as feedback; reviewed weekly |
+| A confirmed lasting change | Canon, goals and affected projects | A proposal or a direct update, propagated |
 
-## Notificações
+## Activation
 
-| Prioridade | Entrega |
+Pick the platform, time zone, time, destination and permissions. Trial once manually. Configure only one schedule per workflow and check its next run on the platform. Change the state in the TOML file only after that check.
+
+## Notifications
+
+| Priority | Delivery |
 | --- | --- |
-| P0 · Crítica | Imediata após deteção, se o canal autorizado estiver disponível |
-| P1 · Importante | Logo que possível, respeitando a política de disponibilidade acordada |
-| P2 · Informativa | Briefing diário |
-| P3 · Melhoria | Revisão semanal |
-| P4 · Contexto | Registo silencioso se tiver valor de retenção |
+| P0 · Critical | Immediately, if the authorised channel is available |
+| P1 · Important | As soon as possible, outside quiet hours |
+| P2 · Informative | Daily briefing |
+| P3 · Improvement | Weekly review |
+| P4 · Context | Silent log, if worth keeping |
 
-Indica acontecimento, impacto, ação proposta, decisão necessária e preparação já concluída. Cumpre as horas de silêncio acordadas. Usa um ID estável por assunto para evitar notificações repetidas. Volta a alertar quando o impacto, o prazo ou a decisão requerida mudar de forma relevante. Sem canal disponível, guarda a pendência autorizada para o próximo contacto.
+State what happened, the impact, the proposed action, the decision needed and the preparation already done. Respect quiet hours ([preferences](../canon/preferences.md#assistant-cadence)). Use a stable ID per topic; alert again only when the impact, deadline or decision changes.
 
-## Execução e falhas
+## Execution and failures
 
-Para trabalho interrompido ou que vá mudar de agente, cria um registo curto em state/ apenas quando for útil e permitido. Para dados que devam permanecer locais, usa work/ e comunica a limitação de portabilidade. Reaproveita o mesmo ID numa nova tentativa.
-
-| Campo | Conteúdo |
-| --- | --- |
-| Identificação | ID estável do fluxo e período ou ID do evento |
-| Estado | Pendente, em execução, bloqueado, parcial ou concluído |
-| Atualidade | Base Git, fontes lidas, data da última verificação e da última execução bem-sucedida |
-| Resultado | Entrega ou referência, efeitos já verificados e mudanças locais por publicar |
-| Retoma | Bloqueio, responsável, próxima ação e condição para tentar novamente |
-
-Antes de repetir, confirma se o ID já foi concluído e verifica os efeitos de uma tentativa parcial. Se existir execução concorrente, aguarda ou coordena com o responsável. Nunca marques como concluído o que só foi proposto. Com capacidade limitada, dá prioridade a compromissos e riscos materiais. Usa a revisão manual quando o agendamento ou a integração ficar indisponível.
+For interrupted work, or work that will change assistant, create a short record in [state/](../state/README.md) only when useful. Before repeating a run, check whether it already completed and what a partial attempt changed. Never mark as done what was only proposed.
