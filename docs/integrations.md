@@ -1,6 +1,6 @@
 # Integrations
 
-None is required. The Life OS works with one assistant that can read and write the repository, and manual briefings.
+What to connect, in order: [setup checklist](setup.md). Beyond GitHub, none is required. The Life OS works with one assistant that can read and write the repository, and manual briefings.
 
 ## The assistant
 

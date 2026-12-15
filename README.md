@@ -19,7 +19,7 @@ The [feedback loop](docs/feedback-loop.md) is the heart of the system. Everythin
 ## Start in 20 minutes
 
 1. **Make a private copy.** On GitHub: "Use this template" → choose **Private**. Never put personal data in a public repository.
-2. **Open it with an assistant that can read and write the repository** (Claude Code, Codex, or a chat bot with GitHub access; see [integrations](docs/integrations.md)). Say: «Lê o AGENTS.md e faz o arranque rápido» (any language works).
+2. **Open it with an assistant that can read and write the repository** (Claude Code, Codex, or a chat bot with GitHub access; see the [setup checklist](docs/setup.md); the assistant tells you what is missing). Say: «Lê o AGENTS.md e faz o arranque rápido» (any language works).
 3. **Answer about ten short questions.** The assistant fills in [you on one page](canon/brief.md), up to three goals and the three fronts in "Now". That's all you need.
 4. **Tomorrow, ask for your briefing.** React in one word: «útil», «ruído», «demasiado», «faltou X». That reaction is the most valuable input in the whole system.
 5. **On Sunday, ask «Revê a minha semana».** The review counts what closed, reads your reactions and proposes **one** change to how the assistant works with you.
