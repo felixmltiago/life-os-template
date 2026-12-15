@@ -2,7 +2,7 @@
 
 Current, validated record of what helps an assistant understand the owner and act in their interest. Start from the request and pick only the relevant files.
 
-**Light by design.** The quick start fills only the [one-page brief](brief.md). Everything else grows from use: feedback fills the [operating manual](operating-manual.md), corrections and life events update the rest. Add depth only when it would change a recommendation.
+**Light by design.** The quick start fills only the [one-page brief](brief.md). Everything else grows from use: feedback fills the [operating manual](operating-manual.md), corrections and life events update the rest. Add depth only when it would change a recommendation. To build a fuller Canon, use [short sessions](../.agents/skills/personal-context-bootstrap/SKILL.md#building-the-canon-in-short-sessions): about ten minutes each, one area at a time.
 
 | File | What it holds | When it gets filled |
 | --- | --- | --- |

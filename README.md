@@ -56,6 +56,6 @@ The [feedback loop](docs/feedback-loop.md) is the heart of the system. Everythin
 1. **Solo, two weeks.** One assistant, briefings on request, a weekly review. Fix what doesn't help.
 2. **Schedule it.** When the briefing is useful most days, schedule the briefing and the weekly review ([workflows](workflows/README.md)).
 3. **A team, if you want.** A main bot on your phone (the COO) and a few specialists ([the team](agents/README.md)).
-4. **Deeper context, only when it pays.** The [operating manual](canon/operating-manual.md) fills from feedback. The [Telos](canon/telos.md) is optional, for when you want the assistant to help with direction, not just execution.
+4. **Deeper context, only when it pays.** Say «Vamos construir o meu Canon» for [short sessions](.agents/skills/personal-context-bootstrap/SKILL.md#building-the-canon-in-short-sessions) of about ten minutes, one area at a time. The [operating manual](canon/operating-manual.md) also fills from feedback. The [Telos](canon/telos.md) is optional, for when you want the assistant to help with direction, not just execution.
 
 Privacy and limits: [governance](governance/README.md). What's in this version: [implementation status](docs/implementation-status.md).
